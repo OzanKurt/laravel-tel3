@@ -2,6 +2,7 @@
     "name": "ozankurt/laravel-tel3",
     "description": "Laravel companion for @ozankurt/tel3: phone validation rules, an E.164 cast, a PhoneNumber value object and a Blade component for the <tel3-input> element.",
     "type": "library",
+    "homepage": "https://github.com/OzanKurt/laravel-tel3",
     "license": "MIT",
     "authors": [
         { "name": "Ozan Kurt" }

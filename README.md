@@ -1,6 +1,6 @@
 # ozankurt/laravel-tel3
 
-Laravel companion for [@ozankurt/tel3](../../README.md): phone validation, an E.164 Eloquent cast, a `PhoneNumber` value object and a Blade component. The tel3 script, engine, CSS and flags ship inside this package and are served from your own domain, so no visitor IP ever reaches a CDN (KVKK / GDPR).
+Laravel companion for [@ozankurt/tel3](https://github.com/OzanKurt/tel3): phone validation, an E.164 Eloquent cast, a `PhoneNumber` value object and a Blade component. The tel3 script, engine, CSS and flags ship inside this package and are served from your own domain, so no visitor IP ever reaches a CDN (KVKK / GDPR).
 
 ```bash
 composer require ozankurt/laravel-tel3
@@ -72,3 +72,7 @@ The cast stores E.164 and throws when you set an invalid number, so validate fir
 composer install
 vendor/bin/pest
 ```
+
+## Assets
+
+`resources/dist` holds the built script and CSS of [@ozankurt/tel3](https://github.com/OzanKurt/tel3), committed so the package works from a Git checkout. Refresh it from a sibling checkout of tel3 with `npm run build` there.
